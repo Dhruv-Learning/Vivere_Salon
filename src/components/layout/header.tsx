@@ -13,7 +13,7 @@ import { CartSheet } from '../cart-sheet';
 import { useCart } from '@/hooks/use-cart';
 
 const navLinks = [
-  { href: '/#services', label: 'Services' },
+  { href: '/services', label: 'Services' },
   { href: '/products', label: 'Products' },
   { href: '/book', label: 'Book Now' },
 ];
