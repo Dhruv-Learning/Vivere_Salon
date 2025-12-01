@@ -6,6 +6,9 @@ import {
   Paintbrush,
   Sparkles,
   ShoppingBag,
+  Gem,
+  Droplets,
+  Flower,
 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
@@ -13,26 +16,84 @@ import { ProductCard } from '@/components/product-card';
 import { AiRecommender } from '@/components/ai-recommender';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import type { Product } from '@/lib/types';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
 
 const featuredProducts = PlaceHolderImages.filter(p => p.tags?.includes('featured')).slice(0, 4) as Product[];
 
 const services = [
   {
-    icon: <Scissors className="h-10 w-10 text-primary-foreground" />,
+    icon: <Scissors className="h-8 w-8 text-primary-foreground" />,
     title: 'Haircuts & Styling',
-    description: 'Modern cuts and elegant styling for any occasion.',
+    description: 'Modern cuts, elegant styling, and nourishing treatments for all hair types.',
+    subServices: [
+      { name: "Women's Haircut", price: "from $90" },
+      { name: "Men's Haircut", price: "from $60" },
+      { name: 'Blowout & Style', price: "from $75" },
+      { name: 'Updo / Formal Styling', price: "from $120" },
+    ],
   },
   {
-    icon: <Paintbrush className="h-10 w-10 text-primary-foreground" />,
-    title: 'Color & Treatments',
-    description: 'Vibrant colors and revitalizing treatments for healthy hair.',
+    icon: <Paintbrush className="h-8 w-8 text-primary-foreground" />,
+    title: 'Color Services',
+    description: 'From subtle highlights to bold new looks, our color experts use top-of-the-line products.',
+    subServices: [
+      { name: 'Single Process Color', price: "from $110" },
+      { name: 'Partial Highlights / Balayage', price: "from $180" },
+      { name: 'Full Highlights / Balayage', price: "from $250" },
+      { name: 'Gloss / Toner', price: "from $80" },
+    ],
   },
   {
-    icon: <Sparkles className="h-10 w-10 text-primary-foreground" />,
-    title: 'Beauty & Skincare',
-    description: 'Facials, makeup, and more to enhance your natural glow.',
+    icon: <Droplets className="h-8 w-8 text-primary-foreground" />,
+    title: 'Hair Treatments',
+    description: 'Revitalize your hair with our deep conditioning and repairing treatments.',
+    subServices: [
+      { name: 'Deep Conditioning Mask', price: "from $50" },
+      { name: 'Keratin Smoothing Treatment', price: "from $350" },
+      { name: 'Scalp Detox Treatment', price: "from $70" },
+      { name: 'Olaplex Bond Repair', price: "from $60" },
+    ],
+  },
+  {
+    icon: <Flower className="h-8 w-8 text-primary-foreground" />,
+    title: 'Skincare & Facials',
+    description: 'Customized facials and skincare solutions to enhance your natural glow.',
+    subServices: [
+      { name: 'Signature Glow Facial', price: "from $150" },
+      { name: 'Hydrating HydraFacial', price: "from $199" },
+      { name: 'Anti-Aging Chemical Peel', price: "from $175" },
+      { name: 'Dermaplaning', price: "from $95" },
+    ],
+  },
+  {
+    icon: <Sparkles className="h-8 w-8 text-primary-foreground" />,
+    title: 'Makeup & Beauty',
+    description: 'Professional makeup for special events or a lesson to perfect your own look.',
+    subServices: [
+      { name: 'Full Makeup Application', price: "from $100" },
+      { name: 'Bridal Makeup Trial & Day-of', price: "from $450" },
+      { name: 'Eyelash Extensions', price: "from $200" },
+      { name: 'Brow Shaping & Tinting', price: "from $50" },
+    ],
+  },
+  {
+    icon: <Gem className="h-8 w-8 text-primary-foreground" />,
+    title: 'Nail & Spa Services',
+    description: 'Indulge in luxurious manicures, pedicures, and relaxing spa treatments.',
+    subServices: [
+      { name: 'Classic Manicure', price: "from $45" },
+      { name: 'Gel Pedicure', price: "from $85" },
+      { name: 'Hot Stone Massage (60 min)', price: "from $140" },
+      { name: 'Body Wrap & Scrub', price: "from $180" },
+    ],
   },
 ];
+
 
 export default function Home() {
   const heroImage = PlaceHolderImages.find(p => p.id === 'hero-1');
@@ -73,25 +134,39 @@ export default function Home() {
               feel your best.
             </p>
           </div>
-          <div className="mt-12 grid grid-cols-1 gap-8 md:grid-cols-3">
-            {services.map((service, index) => (
-              <Card
-                key={index}
-                className="transform-gpu transition-transform duration-300 hover:-translate-y-2 hover:shadow-xl"
-              >
-                <CardHeader className="items-center text-center">
-                  <div className="mb-4 flex h-20 w-20 items-center justify-center rounded-full bg-primary">
-                    {service.icon}
-                  </div>
-                  <CardTitle className="font-headline text-2xl">
-                    {service.title}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent className="text-center text-muted-foreground">
-                  {service.description}
-                </CardContent>
-              </Card>
-            ))}
+          <div className="mt-12 mx-auto max-w-4xl">
+            <Accordion type="single" collapsible className="w-full">
+              {services.map((service, index) => (
+                <AccordionItem value={`item-${index}`} key={index}>
+                  <AccordionTrigger>
+                    <div className="flex items-center gap-4">
+                       <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary flex-shrink-0">
+                         {service.icon}
+                       </div>
+                       <div className='text-left'>
+                         <h3 className="font-headline text-xl">{service.title}</h3>
+                         <p className="text-sm text-muted-foreground font-normal">{service.description}</p>
+                       </div>
+                    </div>
+                  </AccordionTrigger>
+                  <AccordionContent>
+                    <ul className="pl-16 space-y-2 pt-2">
+                      {service.subServices.map((sub, i) => (
+                        <li key={i} className="flex justify-between items-center text-muted-foreground">
+                          <span>{sub.name}</span>
+                          <span className="font-medium text-primary-foreground">{sub.price}</span>
+                        </li>
+                      ))}
+                      <li className='pt-2'>
+                        <Button asChild variant="link" className="p-0 h-auto">
+                          <Link href="/book">Book Now &rarr;</Link>
+                        </Button>
+                      </li>
+                    </ul>
+                  </AccordionContent>
+                </AccordionItem>
+              ))}
+            </Accordion>
           </div>
         </div>
       </section>
