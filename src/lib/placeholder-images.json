@@ -1,3 +1,113 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "name": "Salon Interior",
+      "description": "A tranquil and modern salon interior.",
+      "price": 0,
+      "imageUrl": "https://images.unsplash.com/photo-1695527081874-b674c46f40fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzYWxvbiUyMGludGVyaW9yfGVufDB8fHx8MTc2NDU2OTE1OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "salon interior",
+      "type": "generic"
+    },
+    {
+      "id": "prod-1",
+      "name": "Hydrating Face Serum",
+      "description": "A lightweight serum that delivers a boost of hydration for a plumper, smoother look.",
+      "price": 45,
+      "imageUrl": "https://images.unsplash.com/photo-1688413467080-38de1b669f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXJ1bSUyMGJvdHRsZXxlbnwwfHx8fDE3NjQ1MTAyNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "serum bottle",
+      "type": "product",
+      "tags": [
+        "featured",
+        "skincare"
+      ]
+    },
+    {
+      "id": "prod-2",
+      "name": "Volumizing Hair Mousse",
+      "description": "Achieve incredible volume and long-lasting hold without the crunch.",
+      "price": 28,
+      "imageUrl": "https://images.unsplash.com/photo-1556229165-8aa0ceaa93a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aGFpciUyMHByb2R1Y3R8ZW58MHx8fHwxNzY0NTEzNDI3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hair product",
+      "type": "product",
+      "tags": [
+        "featured",
+        "haircare"
+      ]
+    },
+    {
+      "id": "prod-3",
+      "name": "Rosewater Facial Mist",
+      "description": "A refreshing mist to soothe and re-energize skin throughout the day.",
+      "price": 22,
+      "imageUrl": "https://images.unsplash.com/photo-1693990437531-720851467ffe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxjb3NtZXRpYyUyMGJvdHRsZXxlbnwwfHx8fDE3NjQ1NjkxNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cosmetic bottle",
+      "type": "product",
+      "tags": [
+        "skincare"
+      ]
+    },
+    {
+      "id": "prod-4",
+      "name": "Matte Lipstick",
+      "description": "A long-wearing, highly pigmented matte lipstick in a universal nude shade.",
+      "price": 32,
+      "imageUrl": "https://images.unsplash.com/photo-1725792827459-ccc7bb08d40c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsaXBzdGljayUyMGJlYXV0eXxlbnwwfHx8fDE3NjQ1NjkxNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lipstick beauty",
+      "type": "product",
+      "tags": [
+        "featured",
+        "makeup"
+      ]
+    },
+    {
+      "id": "prod-5",
+      "name": "Nourishing Shampoo",
+      "description": "A gentle shampoo that cleanses while restoring moisture and shine.",
+      "price": 30,
+      "imageUrl": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzaGFtcG9vJTIwYm90dGxlfGVufDB8fHx8MTc2NDUyNDAwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shampoo bottle",
+      "type": "product",
+      "tags": [
+        "haircare"
+      ]
+    },
+    {
+      "id": "prod-6",
+      "name": "Restorative Conditioner",
+      "description": "Pairs with our nourishing shampoo to detangle, smooth, and protect.",
+      "price": 30,
+      "imageUrl": "https://images.unsplash.com/photo-1618331665436-1480d7519f8f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb3NtZXRpYyUyMGJvdHRsZXxlbnwwfHx8fDE3NjQ1NjkxNTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cosmetic bottle",
+      "type": "product",
+      "tags": [
+        "haircare"
+      ]
+    },
+    {
+      "id": "prod-7",
+      "name": "Exfoliating Clay Mask",
+      "description": "A deep-cleansing mask that purifies pores and leaves skin feeling soft.",
+      "price": 38,
+      "imageUrl": "https://images.unsplash.com/photo-1585099591572-b7f6a2fde461?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmYWNlJTIwbWFza3xlbnwwfHx8fDE3NjQ0NjQxNjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "face mask",
+      "type": "product",
+      "tags": [
+        "featured",
+        "skincare"
+      ]
+    },
+    {
+      "id": "prod-8",
+      "name": "Luminous Foundation",
+      "description": "A medium-coverage foundation that provides a natural, luminous finish.",
+      "price": 52,
+      "imageUrl": "https://images.unsplash.com/photo-1453761816053-ed5ba727b5b7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmb3VuZGF0aW9uJTIwbWFrZXVwfGVufDB8fHx8MTc2NDU1NDQwN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "foundation makeup",
+      "type": "product",
+      "tags": [
+        "makeup"
+      ]
+    }
+  ]
 }
